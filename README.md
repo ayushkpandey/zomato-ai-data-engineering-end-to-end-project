@@ -126,4 +126,4 @@ streamlit run ai/rag_chat.py      # chat with reviews
 streamlit run ai/text_to_sql.py   # chat with the warehouse
 ```
 
-> 🎥 **Video walkthrough:** [Watch the full project tutorial on YouTube](https://youtu.be/kYwaNMQ3XT8?si=Ge8ilVxkmGQS6iIg)
+> 🎥 **Video walkthrough :** [Watch the full project tutorial on YouTube](https://youtu.be/kYwaNMQ3XT8?si=Ge8ilVxkmGQS6iIg)
